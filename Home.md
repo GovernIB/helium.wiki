@@ -12,7 +12,7 @@ Podem trobar més informació de Helium classificada en els següents punts:<br>
 * [[Comitè del Producte]]
 * [[Desenvolupadors]]
 * [[Instal·lació]]
-* [Referències]
-* <a href="http://sourceforge.net/projects/gehelium/" target="_blank">Projecte Sourceforge</a>
+* [[Referències]]
+
 
 
