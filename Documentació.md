@@ -32,5 +32,6 @@ Catàleg d'Expedients
 ====================
 Fitxer   | Descripci&oacute;
 -------- | -----------------
-[Catàleg d'Expedients](http://www.plaanibal.com/web/pla-anibal/documentacio?p_p_id=20&_20_folderId=46955)
-| Catàleg d'Expedients per Helium
+[Catàleg d'Expedients](http://www.plaanibal.com/web/pla-anibal/documentacio?p_p_id=20&_20_folderId=46955) | Catàleg d'Expedients per Helium
+
+
