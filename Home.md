@@ -9,9 +9,6 @@ Podem trobar més informació de Helium classificada en els següents punts:<br>
 
 * [[Introducció]]
 * [[Documentació]]
-* <a href="https://sourceforge.net/p/gehelium/news/" target="_blank">Notícies</a>
-* <a href="http://sourceforge.net/apps/mantisbt/gehelium/roadmap_page.php" target="_blank">Full de Ruta (''Roadmap'')</a>
-* <a href="http://sourceforge.net/projects/gehelium/forums/forum/1118023" target="_blank">FAQ</a>
 * [Comitè del Producte]
 * [Desenvolupadors]
 * [Instal·lació]
