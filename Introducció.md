@@ -37,7 +37,7 @@ Característiques principals
 Arquitectura modular de la plataforma
 =====================================
 
-[[https://github.com/GovernIB/helium/raw/binaris/wiki_Attachments/Introducci%C3%B3/attachment/arquitecturahelium.png]]
+[[https://github.com/GovernIB/maven/raw/binaris/helium/wiki_Attachments/Introducci%C3%B3/attachment/arquitecturahelium.png]]
 
 
 L'aplicació consta dels següents mòduls:
