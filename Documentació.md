@@ -18,20 +18,3 @@ Fitxer   | Descripci&oacute;
 [Manual de Instal.lació ](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_instalacio.pdf) | Aquest document explica la instal·lació sobre un servidor tomcat o jboss i el sistema gestor de bbdd oracle.
 [Manual d'Integracions](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_integracions.pdf) | Aquest document explica la integració d'Helium amb altres sistemes.
 
-<br>
-
-Continguts Formatius
-====================
-Fitxer   | Descripci&oacute;
--------- | -----------------
-[Continguts Formatius ](http://www.plaanibal.com/web/pla-anibal/documentacio?p_p_id=20&_20_folderId=46759) | Llista de Continguts Formatius per Helium.
-
-<br>
-
-Catàleg d'Expedients
-====================
-Fitxer   | Descripci&oacute;
--------- | -----------------
-[Catàleg d'Expedients](http://www.plaanibal.com/web/pla-anibal/documentacio?p_p_id=20&_20_folderId=46955) | Catàleg d'Expedients per Helium
-
-
