@@ -3,8 +3,7 @@
 Introducció
 ===========
 
-Per cada producte hi ha un conjunt de persones encarregades de la seva evolució. Aquest grup s'anomena Comitè del Producte i està format per gent de l'IBIT, del Govern de les Illes Balears (DGIDT), del Consell de Mallorca i dels Ajuntaments de l'illa de Mallorca.
-Podeu trobar més informació en el document "Comites de productes.pdf" que podeu trobar en la següent carpeta ['Documentació Comitès'](http://www.plaanibal.com/web/pla-anibal/documentacio?p_p_id=20&_20_folderId=46918) de la web [www.plaanibal.com](http://www.plaanibal.com) .<br>
+Per cada producte hi ha un conjunt de persones encarregades de la seva evolució. Aquest grup s'anomena Comitè del Producte i està format per gent de l'IBIT, del Govern de les Illes Balears (DGIDT), del Consell de Mallorca i dels Ajuntaments de l'illa de Mallorca. <br/>
 Si sou alguna administració o empresa que empri aquest producte i voleu formar part d'aquest comitè, enviau un correu a <a href="mailto:otae@ibit.org">OTAE</a>.
 
 Integrants del Comitè
