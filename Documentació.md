@@ -4,17 +4,15 @@ Manuals d'usuari
 ================
 Fitxer   | Descripci&oacute;
 -------- | -----------------
-[''Manual d`Usuari de Helium''](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/Helium_manual_usuari.pdf) | Manual d'Usuari de l'aplicació Helium.
-[''Manual de Disseny de Helium''](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_disseny.pdf) | Manual de Disseny de l'aplicació Helium.
-[''Manual d'Administració de Helium''](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_admin.pdf) | Manual d'Administració de l'aplicació Helium.
+[''Manual d`Usuari de Helium''](https://github.com/GovernIB/helium/raw/helium-3.3/doc/pdf/Helium_manual_usuari.pdf) | Manual d'Usuari de l'aplicació Helium.
+[''Manual de Disseny de Helium''](https://github.com/GovernIB/helium/raw/helium-3.3/doc/pdf/manual_disseny.pdf) | Manual de Disseny de l'aplicació Helium.
+[''Manual d'Administració de Helium''](https://github.com/GovernIB/helium/raw/helium-3.3/doc/pdf/manual_admin.pdf) | Manual d'Administració de l'aplicació Helium.
 
 <br>
 
-Instal·lació, Compilació i Integració
+Integració
 =====================================
 Fitxer   | Descripci&oacute;
 -------- | -----------------
- [Guia_Rapida_de_Instalacio_de_Helium](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/Guia_Rapida_de_Instalacio_Helium.pdf) | Aquest document explica com a partir d'un binari Helium o una compilació del codi de helium, <br> es pot instal·lar sobre un servidor jboss i un sistema gestor de bbdd postgresql <br> sobre un sistema operatiu Linux.
-[Manual de Instal.lació ](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_instalacio.pdf) | Aquest document explica la instal·lació sobre un servidor tomcat o jboss i el sistema gestor de bbdd oracle.
 [Manual d'Integracions](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_integracions.pdf) | Aquest document explica la integració d'Helium amb altres sistemes.
 
