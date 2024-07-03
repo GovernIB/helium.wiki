@@ -14,5 +14,5 @@ Integració
 =====================================
 Fitxer   | Descripci&oacute;
 -------- | -----------------
-[Manual d'Integracions](https://github.com/GovernIB/helium/raw/helium-3.2/doc/pdf/manual_integracions.pdf) | Aquest document explica la integració d'Helium amb altres sistemes.
+[Manual d'Integracions](https://github.com/GovernIB/helium/raw/helium-3.3/doc/pdf/manual_integracions.pdf) | Aquest document explica la integració d'Helium amb altres sistemes.
 
